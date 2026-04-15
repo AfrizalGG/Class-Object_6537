@@ -1,0 +1,7 @@
+D:\Kampus 2\PEMROGRAMAN (P)\P3\ClassAndObject_6537\ClassAndObject_6537\bin\Debug\ClassAndObject_6537.exe.config
+D:\Kampus 2\PEMROGRAMAN (P)\P3\ClassAndObject_6537\ClassAndObject_6537\bin\Debug\ClassAndObject_6537.exe
+D:\Kampus 2\PEMROGRAMAN (P)\P3\ClassAndObject_6537\ClassAndObject_6537\bin\Debug\ClassAndObject_6537.pdb
+D:\Kampus 2\PEMROGRAMAN (P)\P3\ClassAndObject_6537\ClassAndObject_6537\obj\Debug\ClassAndObject_6537.csproj.AssemblyReference.cache
+D:\Kampus 2\PEMROGRAMAN (P)\P3\ClassAndObject_6537\ClassAndObject_6537\obj\Debug\ClassAndObject_6537.csproj.CoreCompileInputs.cache
+D:\Kampus 2\PEMROGRAMAN (P)\P3\ClassAndObject_6537\ClassAndObject_6537\obj\Debug\ClassAndObject_6537.exe
+D:\Kampus 2\PEMROGRAMAN (P)\P3\ClassAndObject_6537\ClassAndObject_6537\obj\Debug\ClassAndObject_6537.pdb
